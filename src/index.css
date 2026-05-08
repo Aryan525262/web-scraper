@@ -1,0 +1,53 @@
+:root {
+  --text: #4a4a57;
+  --text-h: #121128;
+  --bg: #f7f6fb;
+  --border: #e9e7f2;
+  --accent: #7e4cff;
+  --accent-bg: rgba(126, 76, 255, 0.12);
+  --accent-border: rgba(126, 76, 255, 0.24);
+  --shadow: rgba(0, 0, 0, 0.08) 0 12px 30px -18px;
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  background: var(--bg);
+}
+
+a {
+  color: inherit;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+input,
+button {
+  outline: none;
+}
